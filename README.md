@@ -46,7 +46,7 @@ The dashboard helps users explore revenue, net sales, expenses, profitability, p
 
 Watch the video demonstration to explore the dashboard's navigation, interactive filters, visualizations, bookmarks, and overall functionality.
 
-[▶ Watch the Finance Dashboard Walkthrough](./Dashboard-Walkthrough.mp4)
+https://github.com/user-attachments/assets/a1e39e2c-afde-4141-a9e6-68ebaef8ca57
 
 ## 🚀 How to Explore the Project
 
